@@ -20,7 +20,7 @@ window.RTS_BUILD_PLANS = Object.freeze({
     title: "Eight-Slot Cedar Hat Rack",
     headline: "Build your own eight-slot cedar hat rack.",
     description: "An affordable, beginner-friendly woodworking project that keeps your hats organized. Download the free build plans and make your own.",
-    image: "images/Hat Rack Build Plans.pdf",
+    image: "images/HatRack.png",
     imageAlt: "Eight-slot cedar wooden hat rack",
     pdf: "Hat Rack Build Plans.pdf",
     features: [
