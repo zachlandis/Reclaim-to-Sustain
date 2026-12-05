@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Woodworking Build Plans | Reclaim to Sustain</title>
+<meta name="description" content="Free printable woodworking build plans from Reclaim to Sustain.">
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="styles.css?v=19">
+<style>
+.plans-page [hidden]{display:none!important}
+.plans-checkbox{display:flex!important;align-items:flex-start;gap:10px;font-weight:400!important;line-height:1.4}
+.plans-checkbox input{width:auto!important;margin:2px 0 0!important;flex:none}
+.plans-checkbox span{flex:1}
+.plans-error{width:min(820px,calc(100% - 36px));margin:64px auto 100px;background:white;padding:36px;border-radius:20px}
+.plans-success .btn{display:inline-block}
+</style></head>
+<body class="plans-page">
+<div class="announcement">Free plans. No nonsense. Build something.</div>
+<header class="site-header">
+<a class="brand woodworks-brand" href="index.html"><img class="brand-logo rts-logo" src="../assets/logo.png" alt="Reclaim to Sustain"></a>
+<nav class="desktop-nav"><a href="index.html#shop">Woodworks</a><a href="index.html#custom">Custom Builds</a><a href="../">Landscaping &amp; Irrigation ↗</a></nav>
+<a class="btn btn-small" href="#get-plans">Get the plans</a>
+</header>
+<main id="planContent" hidden>
+<section class="plans-hero"><div><p class="eyebrow">FREE BUILD PLANS</p><h1 id="planHeadline"></h1><p class="hero-sub" id="planDescription"></p><div class="hero-actions"><a class="btn" href="#get-plans">Get the free plans ↓</a></div></div>
+<div class="plans-hero-image"><img id="planImage" src="images/planter-box.png" alt="" loading="eager"></div></section>
+<div class="plans-shell"><section class="plans-card"><p class="eyebrow">WHAT'S INSIDE</p><h2>Real plans, not a generic checklist.</h2><div id="planFeatures" class="plans-preview-grid"></div></section>
+<section class="plans-gate" id="get-plans"><div><p class="eyebrow">GET THE FREE PDF</p><h2>Send me the plans.</h2><p>Enter your name and email to unlock your printable build plans immediately.</p></div><div>
+<form class="plans-gate-form" id="plansLeadForm">
+<input type="checkbox" name="botcheck" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label>First name<input name="name" autocomplete="given-name" required maxlength="80" placeholder="Your first name"></label>
+<label>Email<input type="email" name="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label>
+<label class="plans-checkbox"><input type="checkbox" name="marketing_opt_in" value="yes"><span>Also email me new build plans, projects, and occasional Reclaim to Sustain updates. (Optional)</span></label>
+<div class="captcha-wrap"><div class="h-captcha" data-captcha="true"></div></div>
+<button class="btn" id="plansLeadSubmit" type="submit">Unlock the free plans →</button>
+<p class="plans-status" id="plansLeadStatus" role="status" aria-live="polite"></p>
+<p class="plans-privacy">We'll use your email to process your plan request. Marketing emails are optional.</p>
+</form>
+<div class="plans-success" id="plansLeadSuccess" hidden><p class="eyebrow">YOU'RE IN</p><h3>Your build plans are ready.</h3><a class="btn" id="planDownload" href="#" download>Download the PDF plans ↓</a><p style="margin-top:15px"><a href="index.html#shop">See more Woodworks projects</a></p></div>
+</div></section></div></main>
+<section id="planNotFound" class="plans-error" hidden><h1>That plan isn't available yet.</h1><p>Check your link or browse our current woodworking projects.</p><a class="btn" href="index.html">Browse Woodworks →</a></section>
+<footer><a class="brand footer-brand woodworks-brand" href="index.html"><img class="brand-logo rts-logo" src="../assets/logo.png" alt="Reclaim to Sustain"></a><p>Built locally. Made for outside.</p><p class="fineprint">© <span id="year"></span> Reclaim to Sustain LLC</p></footer>
+<script src="https://web3forms.com/client/script.js" async defer></script>
+<script src="build-plans-catalog.js"></script>
+<script src="build-plans.js"></script>
+</body></html>
