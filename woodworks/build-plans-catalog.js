@@ -1,5 +1,6 @@
-/* Add one entry per published build plan. IDs are used in ?plan= URLs. */
+
 window.RTS_BUILD_PLANS = Object.freeze({
+
   "raised-planter": {
     title: "5' × 2' Elevated Cedar Planter",
     headline: "Build a 5' × 2' elevated cedar planter.",
@@ -13,16 +14,21 @@ window.RTS_BUILD_PLANS = Object.freeze({
       ["Build diagrams", "Wall + bottom-frame layouts"],
       ["Custom sizing", "Formulas for other sizes"]
     ]
+  },
+
+  "hat-rack": {
+    title: "Eight-Slot Cedar Hat Rack",
+    headline: "Build your own eight-slot cedar hat rack.",
+    description: "An affordable, beginner-friendly woodworking project that keeps your hats organized. Download the free build plans and make your own.",
+    image: "images/Hat Rack Build Plans.pdf",
+    imageAlt: "Eight-slot cedar wooden hat rack",
+    pdf: "Hat Rack Build Plans.pdf",
+    features: [
+      ["8 hat slots", "Simple vertical storage"],
+      ["Low material cost", "Built for around $4"],
+      ["Cut diagrams", "Detailed measurements"],
+      ["Assembly instructions", "Step-by-step guide"]
+    ]
   }
-  /* When the finished hat-rack PDF is uploaded to woodworks/, add:
-  ,"hat-rack": {
-    title: "Eight-Slat Hat Rack",
-    headline: "Build an eight-slat wooden hat rack.",
-    description: "Measurements, materials and step-by-step construction.",
-    image: "images/hat-rack.png",
-    imageAlt: "Wooden eight-slat hat rack",
-    pdf: "hat-rack-build-plans.pdf",
-    features: [["Materials", "Shopping list"], ["Cut list", "Measured cuts"], ["Assembly", "Build sequence"]]
-  }
-  */
+
 });
