@@ -8,7 +8,9 @@
   if(filter){const tiles=Array.from(document.querySelectorAll('[data-service]')); const groups=Array.from(document.querySelectorAll('[data-service-group]'));const status=document.querySelector('#search-status'); const apply=()=>{const query=filter.value.toLowerCase().trim();let count=0;for(const tile of tiles){tile.hidden=!tile.dataset.service.toLowerCase().includes(query);if(!tile.hidden)count++;}for(const group of groups){group.hidden=!group.querySelector('[data-service]:not([hidden])');}status.textContent=query?count+' matching services':tiles.length+' services';};filter.addEventListener('input',apply);apply();}
   const form=document.querySelector('#lead-form'), status=document.querySelector('#form-status');
   if(form && status){
-    const preferred=new URLSearchParams(location.search).get('service');
+    const requested=new URLSearchParams(location.search).get('service');
+    const serviceAliases={"Garden Arbor Installation":"Custom Garden Arbors","Garden Arch Installation":"Custom Garden Arches","Garden Bench Installation":"Custom Garden Benches","Trellis Wall Installation":"Custom Trellis Walls"};
+    const preferred=serviceAliases[requested]||requested;
     const select=form.querySelector('[name="project_type"]');
     if(preferred && select && Array.from(select.options).some(o=>o.value===preferred)) select.value=preferred;
     form.addEventListener('submit',async e=>{
