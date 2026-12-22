@@ -23,3 +23,15 @@ figure figcaption a{text-decoration:underline;text-underline-offset:2px}
 .photo-credits-list a{text-decoration:underline;text-underline-offset:2px}
 .booking-note{border-top:1px solid var(--line);padding-top:18px;font-size:.9rem;color:var(--muted)}
 @media(max-width:700px){.detail-hero.hero-text{padding:36px 0 40px}.text-hero-inner>div{padding:3px 0 3px 15px}.text-hero-inner .hero-note{font-size:.94rem}}
+
+/* Unique illustrative photography on service landing pages and service cards. */
+.service-hero-visual img{aspect-ratio:1.05;object-fit:cover;object-position:center}
+.service-photo-grid .service-photo-tile{padding:0 0 15px;gap:8px;overflow:hidden;min-width:0}
+.service-photo-grid .service-tile-image{width:100%;aspect-ratio:1;object-fit:cover;object-position:center;display:block;margin-bottom:5px}
+.service-photo-grid .service-photo-tile strong,.service-photo-grid .service-photo-tile p,.service-photo-grid .service-photo-tile small{margin-left:17px;margin-right:17px}
+.service-photo-grid .service-photo-tile small{margin-top:auto}
+.service-photo-directory .service-photo-tile{display:grid;grid-template-columns:92px minmax(0,1fr);column-gap:12px;row-gap:4px;align-content:start;padding:12px;align-items:start}
+.service-photo-directory .service-photo-tile[hidden],.service-photo-grid .service-photo-tile[hidden]{display:none}
+.service-photo-directory .service-tile-image{width:92px;height:92px;object-fit:cover;border-radius:5px;grid-row:1/4;grid-column:1}
+.service-photo-directory .service-photo-tile strong,.service-photo-directory .service-photo-tile p,.service-photo-directory .service-photo-tile small{grid-column:2}
+@media(max-width:700px){.service-photo-grid .service-tile-image{aspect-ratio:1}.service-photo-directory .service-photo-tile{grid-template-columns:80px minmax(0,1fr);gap:6px 10px}.service-photo-directory .service-tile-image{width:80px;height:80px}}
